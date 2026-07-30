@@ -1,0 +1,13 @@
+{
+  "itemGroup.dragonsbasket": "Example Mod Tab",
+  "block.dragonsbasket.example_block": "Example Block",
+  "item.dragonsbasket.example_item": "Example Item",
+
+  "dragonsbasket.configuration.title": "Dragon's Basket Configs",
+  "dragonsbasket.configuration.section.dragonsbasket.common.toml": "Dragon's Basket Configs",
+  "dragonsbasket.configuration.section.dragonsbasket.common.toml.title": "Dragon's Basket Configs",
+  "dragonsbasket.configuration.items": "Item List",
+  "dragonsbasket.configuration.logDirtBlock": "Log Dirt Block",
+  "dragonsbasket.configuration.magicNumberIntroduction": "Magic Number Text",
+  "dragonsbasket.configuration.magicNumber": "Magic Number"
+}
