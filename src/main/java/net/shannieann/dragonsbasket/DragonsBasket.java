@@ -1,5 +1,7 @@
 package net.shannieann.dragonsbasket;
 
+import net.shannieann.dragonsbasket.block.ModBlocks;
+import net.shannieann.dragonsbasket.creativemodetab.ModCreativeModeTabs;
 import net.shannieann.dragonsbasket.item.ModItems;
 import org.slf4j.Logger;
 
@@ -32,7 +34,14 @@ public class DragonsBasket {
         // Register the commonSetup method for modloading
         modEventBus.addListener(this::commonSetup);
 
+        //Registering mod creative tabs
+        ModCreativeModeTabs.register(modEventBus);
+
+        //Registering mod items
         ModItems.register(modEventBus);
+
+        //Registering mod blocks
+        ModBlocks.register(modEventBus);
 
         NeoForge.EVENT_BUS.register(this);
 
@@ -54,6 +63,9 @@ public class DragonsBasket {
         }
         if(event.getTabKey() == CreativeModeTabs.COMBAT) {
             event.accept(ModItems.CHANCLA);
+        }
+        if(event.getTabKey() == CreativeModeTabs.BUILDING_BLOCKS) {
+            event.accept(ModBlocks.AMETRINE_BLOCK);
         }
     }
 

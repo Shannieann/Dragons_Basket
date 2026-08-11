@@ -1,4 +1,13 @@
 {
   "item.dragonsbasket.chancla": "Chancla",
-  "item.dragonsbasket.ametrine": "Ametrine"
+  "item.dragonsbasket.ametrine": "Ametrine",
+
+  "block.dragonsbasket.ametrine_block": "Block of Ametrine",
+  "block.dragonsbasket.magpite_block": "Block of Magpite",
+  "block.dragonsbasket.magpite_ore": "Magpite ore",
+
+
+  "creativetab.dragonsbasket.dragon_care_items": "Dragon Care Items",
+  "creativetab.dragonsbasket.dragon_care_blocks": "Dragon Care Blocks"
+
 }

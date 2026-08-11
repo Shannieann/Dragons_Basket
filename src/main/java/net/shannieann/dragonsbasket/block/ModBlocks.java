@@ -1,0 +1,68 @@
+package net.shannieann.dragonsbasket.block;
+
+import net.minecraft.core.registries.BuiltInRegistries;
+import net.minecraft.resources.ResourceKey;
+import net.minecraft.util.valueproviders.UniformInt;
+import net.minecraft.world.item.BlockItem;
+import net.minecraft.world.level.block.Block;
+import net.minecraft.world.level.block.DropExperienceBlock;
+import net.minecraft.world.level.block.SoundType;
+import net.minecraft.world.level.block.state.BlockBehaviour;
+import net.neoforged.bus.api.IEventBus;
+import net.neoforged.neoforge.registries.DeferredBlock;
+import net.neoforged.neoforge.registries.DeferredRegister;
+import net.shannieann.dragonsbasket.DragonsBasket;
+import net.shannieann.dragonsbasket.item.ModItems;
+
+import java.util.function.Function;
+
+public class ModBlocks {
+    public static final DeferredRegister.Blocks BLOCKS =
+            DeferredRegister.createBlocks(DragonsBasket.MOD_ID);
+
+        public static ResourceKey<Block> getRK(Block block) {
+            return BuiltInRegistries.BLOCK.getResourceKey(block).get();
+        }
+
+        //Registering Ametrine block with Amethyst sound and requires tool to drop property.
+    public static final DeferredBlock<Block> AMETRINE_BLOCK = registerBlock("ametrine_block",
+            properties -> new Block(properties.strength(4f)
+                    .requiresCorrectToolForDrops().sound(SoundType.AMETHYST)));        //Registering Ametrine block with Amethyst sound and requires tool to drop property.
+
+    public static final DeferredBlock<Block> MAGPITE_BLOCK = registerBlock("magpite_block",
+            properties -> new Block(properties.strength(3f)
+                    .requiresCorrectToolForDrops().sound(SoundType.IRON)));
+
+    public static final DeferredBlock<Block> MAGPITE_ORE = registerBlock("magpite_ore",
+            properties -> new DropExperienceBlock(UniformInt.of(2, 4), properties.strength(4f)
+                    .requiresCorrectToolForDrops().sound(SoundType.STONE)));
+
+    public static final DeferredBlock<Block> NETHER_MAGPITE_ORE = registerBlock("nether_magpite_ore",
+            properties -> new DropExperienceBlock(UniformInt.of(2, 4), properties.strength(4f)
+                    .requiresCorrectToolForDrops().sound(SoundType.STONE)));
+
+    public static final DeferredBlock<Block> DEEPSLATE_MAGPITE_ORE = registerBlock("deepslate_magpite_ore",
+            properties -> new DropExperienceBlock(UniformInt.of(4, 8), properties.strength(4f)
+                    .requiresCorrectToolForDrops().sound(SoundType.STONE)));
+
+
+
+
+
+    private static <T extends Block> DeferredBlock<T> registerBlock(String name, Function<BlockBehaviour.Properties, T> function) {
+            //Lines below is registering the block and then the block item and then returning it.
+        DeferredBlock<T> toReturn = BLOCKS.registerBlock(name, function);
+        registerBlockItem(name, toReturn);
+        return toReturn;
+    }
+
+    //Helper method to register block items.
+    private static <T extends Block> void registerBlockItem(String name, DeferredBlock<T> block) {
+        //Pass in the block item and registers it with the block prefix
+        ModItems.Items.registerItem(name,properties -> new BlockItem(block.get(), properties.useBlockDescriptionPrefix()));
+    }
+
+    public static void register(IEventBus eventBus) {
+        BLOCKS.register(eventBus);
+    }
+}
