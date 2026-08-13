@@ -1,13 +1,21 @@
 {
   "item.dragonsbasket.chancla": "Chancla",
   "item.dragonsbasket.ametrine": "Ametrine",
+  "item.dragonsbasket.raw_magpite": "Raw Magpite",
+  "item.dragonsbasket.magpite_ingot": "Magpite ingot",
+
+  "item.dragonsbasket.dowser.no_valuables": "No Valuables Found",
+  "item.dragonsbasket.dowser": "Dowser",
 
   "block.dragonsbasket.ametrine_block": "Block of Ametrine",
   "block.dragonsbasket.magpite_block": "Block of Magpite",
   "block.dragonsbasket.magpite_ore": "Magpite ore",
+  "block.dragonsbasket.nether_magpite_ore": "Block of Nether Magpite ore",
+  "block.dragonsbasket.deepslate_magpite_ore": "Block of Deepslate Magpite ore",
 
 
   "creativetab.dragonsbasket.dragon_care_items": "Dragon Care Items",
   "creativetab.dragonsbasket.dragon_care_blocks": "Dragon Care Blocks"
+
 
 }

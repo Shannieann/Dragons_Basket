@@ -28,6 +28,7 @@ public class ModCreativeModeTabs {
                         output.accept(ModItems.CHANCLA);
                         output.accept(ModItems.RAW_MAGPITE);
                         output.accept(ModItems.MAGPITE_INGOT);
+                        output.accept(ModItems.DOWSER);
 
 
 

@@ -7,6 +7,7 @@ import net.neoforged.bus.api.IEventBus;
 import net.neoforged.neoforge.registries.DeferredItem;
 import net.neoforged.neoforge.registries.DeferredRegister;
 import net.shannieann.dragonsbasket.DragonsBasket;
+import net.shannieann.dragonsbasket.item.custom.DowserItem;
 
 public class ModItems {
     public static final DeferredRegister.Items Items = DeferredRegister.createItems(DragonsBasket.MOD_ID);
@@ -15,6 +16,9 @@ public class ModItems {
     public static final DeferredItem<Item> AMETRINE = Items.registerSimpleItem("ametrine");
     public static final DeferredItem<Item> RAW_MAGPITE = Items.registerSimpleItem("raw_magpite");
     public static final DeferredItem<Item> MAGPITE_INGOT = Items.registerSimpleItem("magpite_ingot");
+
+    public static final DeferredItem<Item> DOWSER = Items.registerItem("dowser",
+            properties -> new DowserItem(properties.durability(64)));
 
 
     public static ResourceKey<Item> getRK(Item item) {

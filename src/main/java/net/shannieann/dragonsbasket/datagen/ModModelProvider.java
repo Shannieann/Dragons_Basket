@@ -21,6 +21,7 @@ public class ModModelProvider extends ModelProvider {
         itemModels.generateFlatItem(ModItems.AMETRINE.get(), ModelTemplates.FLAT_ITEM);
         itemModels.generateFlatItem(ModItems.RAW_MAGPITE.get(), ModelTemplates.FLAT_ITEM);
         itemModels.generateFlatItem(ModItems.MAGPITE_INGOT.get(), ModelTemplates.FLAT_ITEM);
+        itemModels.generateFlatItem(ModItems.DOWSER.get(), ModelTemplates.FLAT_ITEM);
 
             /* Blocks */
         blockModels.createTrivialCube(ModBlocks.AMETRINE_BLOCK.get());
