@@ -22,6 +22,8 @@ public class ModModelProvider extends ModelProvider {
         itemModels.generateFlatItem(ModItems.RAW_MAGPITE.get(), ModelTemplates.FLAT_ITEM);
         itemModels.generateFlatItem(ModItems.MAGPITE_INGOT.get(), ModelTemplates.FLAT_ITEM);
         itemModels.generateFlatItem(ModItems.DOWSER.get(), ModelTemplates.FLAT_ITEM);
+        itemModels.generateFlatItem(ModItems.GOLDEN_NUGGET.get(), ModelTemplates.FLAT_ITEM);
+        itemModels.generateFlatItem(ModItems.DRACONIC_PEARL.get(), ModelTemplates.FLAT_ITEM);
 
             /* Blocks */
         blockModels.createTrivialCube(ModBlocks.AMETRINE_BLOCK.get());
@@ -29,5 +31,6 @@ public class ModModelProvider extends ModelProvider {
         blockModels.createTrivialCube(ModBlocks.MAGPITE_BLOCK.get());
         blockModels.createTrivialCube(ModBlocks.NETHER_MAGPITE_ORE.get());
         blockModels.createTrivialCube(ModBlocks.DEEPSLATE_MAGPITE_ORE.get());
+        blockModels.createTrivialCube(ModBlocks.MAGIC_BLOCK.get());
     }
 }

@@ -42,6 +42,8 @@ public class ModBlockLootTableProvider extends BlockLootSubProvider {
 
         add(ModBlocks.AMETRINE_BLOCK.get(),
                 createMultipleOreDrops(ModBlocks.AMETRINE_BLOCK.get(), ModItems.AMETRINE.get(), 4, 7));
+
+        dropSelf(ModBlocks.MAGIC_BLOCK.get());
           }
 
     //When I want drops to work like copper or other similar blocks

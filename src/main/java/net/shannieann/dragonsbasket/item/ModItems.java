@@ -7,6 +7,7 @@ import net.neoforged.bus.api.IEventBus;
 import net.neoforged.neoforge.registries.DeferredItem;
 import net.neoforged.neoforge.registries.DeferredRegister;
 import net.shannieann.dragonsbasket.DragonsBasket;
+import net.shannieann.dragonsbasket.food.ModFoods;
 import net.shannieann.dragonsbasket.item.custom.DowserItem;
 
 public class ModItems {
@@ -20,6 +21,11 @@ public class ModItems {
     public static final DeferredItem<Item> DOWSER = Items.registerItem("dowser",
             properties -> new DowserItem(properties.durability(64)));
 
+    public static final DeferredItem<Item> GOLDEN_NUGGET = Items.registerItem("golden_nugget",
+            properties -> new Item(properties.food(ModFoods.GOLDEN_NUGGET, ModFoods.GOLDEN_NUGGET_CONSUMABLE)));
+
+    public static final DeferredItem<Item> DRACONIC_PEARL = Items.registerItem("draconic_pearl",
+            properties -> new Item(properties.stacksTo(32)));
 
     public static ResourceKey<Item> getRK(Item item) {
         return BuiltInRegistries.ITEM.getResourceKey(item).get();

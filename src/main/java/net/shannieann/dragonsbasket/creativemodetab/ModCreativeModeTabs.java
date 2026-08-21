@@ -29,7 +29,8 @@ public class ModCreativeModeTabs {
                         output.accept(ModItems.RAW_MAGPITE);
                         output.accept(ModItems.MAGPITE_INGOT);
                         output.accept(ModItems.DOWSER);
-
+                        output.accept(ModItems.GOLDEN_NUGGET);
+                        output.accept(ModItems.DRACONIC_PEARL);
 
 
                     }).build());
@@ -46,6 +47,7 @@ public class ModCreativeModeTabs {
                         output.accept(ModBlocks.MAGPITE_ORE);
                         output.accept(ModBlocks.NETHER_MAGPITE_ORE);
                         output.accept(ModBlocks.DEEPSLATE_MAGPITE_ORE);
+                        output.accept(ModBlocks.MAGIC_BLOCK);
 
                     }).build());
 

@@ -12,6 +12,7 @@ import net.neoforged.bus.api.IEventBus;
 import net.neoforged.neoforge.registries.DeferredBlock;
 import net.neoforged.neoforge.registries.DeferredRegister;
 import net.shannieann.dragonsbasket.DragonsBasket;
+import net.shannieann.dragonsbasket.block.custom.MagicBlock;
 import net.shannieann.dragonsbasket.item.ModItems;
 
 import java.util.function.Function;
@@ -45,7 +46,9 @@ public class ModBlocks {
             properties -> new DropExperienceBlock(UniformInt.of(4, 8), properties.strength(4f)
                     .requiresCorrectToolForDrops().sound(SoundType.STONE)));
 
-
+    public static final DeferredBlock<Block> MAGIC_BLOCK = registerBlock("magic_block",
+            properties -> new MagicBlock(properties.strength(2f)
+                    .requiresCorrectToolForDrops().sound(SoundType.DECORATED_POT)));
 
 
 

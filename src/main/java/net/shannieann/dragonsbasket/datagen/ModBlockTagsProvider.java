@@ -23,7 +23,8 @@ public class ModBlockTagsProvider extends BlockTagsProvider {
                 .add(ModBlocks.getRK(ModBlocks.MAGPITE_ORE.get()))
                 .add(ModBlocks.getRK(ModBlocks.NETHER_MAGPITE_ORE.get()))
                 .add(ModBlocks.getRK(ModBlocks.DEEPSLATE_MAGPITE_ORE.get()))
-                .add(ModBlocks.getRK(ModBlocks.AMETRINE_BLOCK.get()));
+                .add(ModBlocks.getRK(ModBlocks.AMETRINE_BLOCK.get()))
+                .add(ModBlocks.getRK(ModBlocks.MAGIC_BLOCK.get()));
 
 
         tag(BlockTags.NEEDS_IRON_TOOL)

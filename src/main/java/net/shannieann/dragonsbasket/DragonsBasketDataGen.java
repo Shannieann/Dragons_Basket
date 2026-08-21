@@ -7,10 +7,7 @@ import net.minecraft.world.level.storage.loot.parameters.LootContextParamSets;
 import net.neoforged.bus.api.SubscribeEvent;
 import net.neoforged.fml.common.EventBusSubscriber;
 import net.neoforged.neoforge.data.event.GatherDataEvent;
-import net.shannieann.dragonsbasket.datagen.ModBlockLootTableProvider;
-import net.shannieann.dragonsbasket.datagen.ModBlockTagsProvider;
-import net.shannieann.dragonsbasket.datagen.ModModelProvider;
-import net.shannieann.dragonsbasket.datagen.ModRecipeProvider;
+import net.shannieann.dragonsbasket.datagen.*;
 
 import java.util.Collections;
 import java.util.List;
@@ -29,6 +26,6 @@ public class DragonsBasketDataGen {
                 List.of(new LootTableProvider.SubProviderEntry(ModBlockLootTableProvider::new, LootContextParamSets.BLOCK)), lookupProvider));
 
         generator.addProvider(true, new ModRecipeProvider.Runner(packOutput, lookupProvider));
-
+        generator.addProvider(true, new ModDataMapProvider(packOutput, lookupProvider));
     }
 }
