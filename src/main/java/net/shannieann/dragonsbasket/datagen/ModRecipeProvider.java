@@ -72,6 +72,13 @@ public class ModRecipeProvider extends RecipeProvider {
 
         oreSmelting(MAGPITE_SMELTABLES, RecipeCategory.MISC, CookingBookCategory.MISC, ModItems.MAGPITE_INGOT.get(), 0.25f, 200, "magpite");
         oreBlasting(MAGPITE_SMELTABLES, RecipeCategory.MISC, CookingBookCategory.MISC, ModItems.MAGPITE_INGOT.get(), 0.25f, 100, "magpite");
+
+        stairBuilder(ModBlocks.MAGPITE_STAIRS.get(), Ingredient.of(ModBlocks.MAGPITE_BLOCK))
+                .unlockedBy(getHasName(ModBlocks.MAGPITE_BLOCK.get()), has(ModBlocks.MAGPITE_BLOCK))
+                .group("magpite")
+                .save(output);
+
+        slab(RecipeCategory.BUILDING_BLOCKS, ModBlocks.MAGPITE_SLAB.get(), ModBlocks.MAGPITE_BLOCK.get());
     }
 
     @Override

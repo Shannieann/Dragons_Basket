@@ -16,6 +16,7 @@ import net.minecraft.world.level.Level;
 import net.minecraft.world.level.block.Block;
 import net.minecraft.world.level.block.state.BlockState;
 import net.minecraft.world.phys.BlockHitResult;
+import net.shannieann.dragonsbasket.datagen.tags.ModTags;
 import net.shannieann.dragonsbasket.item.ModItems;
 
 public class MagicBlock extends Block {
@@ -53,7 +54,7 @@ public class MagicBlock extends Block {
 
     private boolean isValidItem(ItemStack item) {
 
-        return item.is(Items.IRON_NUGGET) || item.is(Items.COPPER_NUGGET) || item.is(ModItems.AMETRINE);
+        return item.is(ModTags.Items.TRANSFORMABLE_ITEMS);
     }
 
 }

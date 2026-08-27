@@ -28,9 +28,12 @@ public class ModModelProvider extends ModelProvider {
             /* Blocks */
         blockModels.createTrivialCube(ModBlocks.AMETRINE_BLOCK.get());
         blockModels.createTrivialCube(ModBlocks.MAGPITE_ORE.get());
-        blockModels.createTrivialCube(ModBlocks.MAGPITE_BLOCK.get());
         blockModels.createTrivialCube(ModBlocks.NETHER_MAGPITE_ORE.get());
         blockModels.createTrivialCube(ModBlocks.DEEPSLATE_MAGPITE_ORE.get());
         blockModels.createTrivialCube(ModBlocks.MAGIC_BLOCK.get());
+
+        blockModels.family(ModBlocks.MAGPITE_BLOCK.get())
+                .stairs(ModBlocks.MAGPITE_STAIRS.get())
+                .slab(ModBlocks.MAGPITE_SLAB.get());
     }
 }

@@ -16,9 +16,15 @@
   "block.dragonsbasket.deepslate_magpite_ore": "Block of Deepslate Magpite ore",
   "block.dragonsbasket.magic_block": "Magic block",
 
+  "block.dragonsbasket.magpite_stairs": "Magpite stairs",
+  "block.dragonsbasket.magpite_slab": "Magpite slab",
 
   "creativetab.dragonsbasket.dragon_care_items": "Dragon Care Items",
-  "creativetab.dragonsbasket.dragon_care_blocks": "Dragon Care Blocks"
+  "creativetab.dragonsbasket.dragon_care_blocks": "Dragon Care Blocks",
+  "tooltip.dragonsbasket.draconic_pearl.tooltip": "Unborn dragons brimming with energy.",
+  "tooltip.dragonsbasket.magic_block.tooltip": "Shinies to §gold§r",
+  "tooltip.dragonsbasket.dowser.shift_down": "Discover valuables by clicking on blocks",
+  "tooltip.dragonsbasket.dowser": "Press shift"
 
 
 }

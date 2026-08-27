@@ -47,6 +47,10 @@ public class ModCreativeModeTabs {
                         output.accept(ModBlocks.MAGPITE_ORE);
                         output.accept(ModBlocks.NETHER_MAGPITE_ORE);
                         output.accept(ModBlocks.DEEPSLATE_MAGPITE_ORE);
+
+                        output.accept(ModBlocks.MAGPITE_STAIRS);
+                        output.accept(ModBlocks.MAGPITE_SLAB);
+
                         output.accept(ModBlocks.MAGIC_BLOCK);
 
                     }).build());

@@ -1,14 +1,20 @@
 package net.shannieann.dragonsbasket.item;
 
 import net.minecraft.core.registries.BuiltInRegistries;
+import net.minecraft.network.chat.Component;
 import net.minecraft.resources.ResourceKey;
 import net.minecraft.world.item.Item;
+import net.minecraft.world.item.ItemStack;
+import net.minecraft.world.item.TooltipFlag;
+import net.minecraft.world.item.component.TooltipDisplay;
 import net.neoforged.bus.api.IEventBus;
 import net.neoforged.neoforge.registries.DeferredItem;
 import net.neoforged.neoforge.registries.DeferredRegister;
 import net.shannieann.dragonsbasket.DragonsBasket;
 import net.shannieann.dragonsbasket.food.ModFoods;
 import net.shannieann.dragonsbasket.item.custom.DowserItem;
+
+import java.util.function.Consumer;
 
 public class ModItems {
     public static final DeferredRegister.Items Items = DeferredRegister.createItems(DragonsBasket.MOD_ID);
@@ -25,7 +31,13 @@ public class ModItems {
             properties -> new Item(properties.food(ModFoods.GOLDEN_NUGGET, ModFoods.GOLDEN_NUGGET_CONSUMABLE)));
 
     public static final DeferredItem<Item> DRACONIC_PEARL = Items.registerItem("draconic_pearl",
-            properties -> new Item(properties.stacksTo(32)));
+            properties -> new Item(properties.stacksTo(32)) {
+                @Override
+                public void appendHoverText(ItemStack itemStack, TooltipContext context, TooltipDisplay display, Consumer<Component> builder, TooltipFlag tooltipFlag) {
+                    builder.accept(Component.translatable("tooltip.dragonsbasket.draconic_pearl.tooltip"));
+                    super.appendHoverText(itemStack, context, display, builder, tooltipFlag);
+                }
+            });
 
     public static ResourceKey<Item> getRK(Item item) {
         return BuiltInRegistries.ITEM.getResourceKey(item).get();
